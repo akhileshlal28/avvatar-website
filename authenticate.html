@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./Static/Images/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Authenticate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div id="menu">
+            <i class="fas fa-bars"></i>
+            <a href="index.html"><img src="./Static/Images/logo.png" alt="logo"></a>
+            <div id="menu-child">
+                <a href="About.html">
+                    <p>ABOUT US</p>
+                </a>
+                <p>PRODUCTS</p>
+                <a href="authenticate.html">
+                    <p>AUTHENTICATE</p>
+                </a>
+                <p>TRACK ORDER</p>
+                <p>FAQS</p>
+                <a href="contact.html">
+                    <p>CONTACT US</p>
+                </a>
+            </div>
+            <div id="nav-icons">
+                <i class="fas fa-search"></i>
+                <i class="far fa-user-circle"></i>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </div>
+    </header>
+    <main id="auth-main">
+        <section id="label">
+            <div>
+                <p><span>AUTHENTICATE</span> YOUR PRODUCT</p>
+            </div>
+
+            <div id="label-child">
+                <p>SELECT YOUR LABEL</p>
+                <div id="label-child-img">
+                    <img src="Static/Images/label1.png" alt="label1">
+                    <img src="Static/Images/label2.png" alt="label2">
+                </div>
+                <p>Scratch the label on the lid to unveil the unique verification code.</p>
+            </div>
+        </section>
+
+        <section id="code">
+            <div id="code-child">
+                <p>ENTER THE UNIQUE CODE</p>
+                <input type="number" name="code">
+            </div>
+        </section>
+
+        <section id="form">
+            <input type="text" name="name" placeholder="First Name*">
+            <input type="text" name="lname" placeholder="Last Name*">
+            <input type="number" name="num" placeholder="Mobile Number*">
+            <input type="email" name="email" placeholder="Email*">
+            <input type="text" name="state" placeholder="State*">
+            <input type="text" name="city" placeholder="City*">
+            <input type="number" name="pin" placeholder="Pincode*">
+            <select name="purchased-from">
+                <option value="online-official">Online Official Website</option>
+                <option value="online-amazon">Online Amazon Website</option>
+                <option value="online-offiline">Offline Authorized Store</option>
+            </select>
+
+        </section>
+        <section id="telegram-info">
+            <button>Verify</button>
+        </section>
+    </main>
+    <footer>
+        <section id="footer">
+            <img src="Static/Images/logo.png" alt="logo">
+            <div class="options">
+                <p>Products</p>
+                <p>></p>
+            </div>
+            <hr>
+            <div class="options">
+                <p>Information</p>
+                <p>></p>
+            </div>
+            <hr>
+            <div id="footer-child">
+                <div id="contact">
+                    <p>CONTACT US</p>
+                    <p>Toll Free Number: <span>180018001800</span></p>
+                    <p>Avvatar Care Email : <span>xyz@mail.com</span></p>
+                    <p>Email & Call timings</p>
+                    <span>
+                        <p>Monday to Saturday (11.00AM - 6.00PM)</p>
+                    </span>
+                </div>
+
+                <div id="fonts">
+                    <p>Follow Us On</p>
+                    <i class="fab fa-facebook-square"></i>
+                    <i class="fab fa-twitter-square"></i>
+                    <i class="fab fa-instagram-square"></i>
+                    <i class="fab fa-whatsapp-square"></i>
+                </div>
+
+                <div id="footer-img">
+                    <img src="Static/Images/footer-logos.png" alt="certified">
+                </div>
+        </section>
+        </div>
+
+        <section id="copyR">
+            <p>Copyright &copy; 2025 Avvatar</p>
+
+        </section>
+    </footer>
+</body>
+
+</html>
